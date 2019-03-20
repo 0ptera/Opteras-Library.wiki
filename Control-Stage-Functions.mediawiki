@@ -1,6 +1,6 @@
 
-== script/misc ==
-=== get_distance === 
+= script/misc =
+== get_distance == 
 : calculates the distance in tiles between two positions
 : Parameters:
 :: position1 -> LuaPosition
@@ -8,7 +8,7 @@
 : Returns:
 :: distance -> double
 
-=== create_icons === 
+== create_icons ==
 : adds new icon layers to a prototype icon or icons
 : Parameters:
 :: prototype -> LuaPrototype
@@ -17,7 +17,7 @@
 :: created layered icons  -> array of icon_layer { icon, icon_size, tint (optional) }
 :: nil on error
 
-=== multiply_energy_value === 
+== multiply_energy_value == 
 : multiplies energy string, e.g. '12kW' with factor
 : Parameters:
 :: energy -> string
@@ -25,15 +25,15 @@
 : Returns:
 :: energy -> string
 
-== script/train ==
-=== get_main_locomotive === 
+= script/train =
+== get_main_locomotive == 
 find main locomotive in a given train
 : Parameters:
 :: train -> LuaTrain
 : Returns:
 :: locomotive -> LuaLocomotive
 
-=== get_train_name === 
+== get_train_name == 
 : find main locomotive name in a given train
 : Parameters:
 :: train -> LuaTrain

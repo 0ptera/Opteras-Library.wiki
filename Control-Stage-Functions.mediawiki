@@ -31,7 +31,7 @@ find main locomotive in a given train
 : Parameters:
 :: train -> LuaTrain
 : Returns:
-:: locomotive -> LuaLocomotive
+:: locomotive -> LuaEntity
 
 == get_train_name == 
 : find main locomotive name in a given train
@@ -39,3 +39,10 @@ find main locomotive in a given train
 :: train -> LuaTrain
 : Returns:
 :: name -> string
+
+== rotate_carriage == 
+: rotates a single carriage of a train
+: Parameters:
+:: carriage -> LuaEntity
+: Returns:
+:: true if rotated successful

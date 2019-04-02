@@ -46,3 +46,12 @@ find main locomotive in a given train
 :: carriage -> LuaEntity
 : Returns:
 :: true if rotated successful
+
+== get_train_composition_string == 
+: creates string representing train composition
+: L for locomotives, C for cargo wagons, F for fluid wagons, A for artillery wagon
+: Parameters:
+:: train-> LuaTrain
+: Returns:
+:: string
+

@@ -66,7 +66,7 @@ find main locomotive in a given train
 = script/logger =
 Adds customized log, print and tostring functions.
 To import the logger module, add this code to your mod:
- <nowiki>custom_log, custom_print, custom_tostring, logger_settings = require(_"__OpteraLib___.script.logger")()
+ <nowiki>custom_log, custom_print, custom_tostring, logger_settings = require("__OpteraLib___.script.logger")()
 </nowiki>
 
 == custom_log ==

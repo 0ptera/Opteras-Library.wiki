@@ -55,3 +55,10 @@ find main locomotive in a given train
 : Returns:
 :: string
 
+== open_train_gui == 
+: opens train GUI for given player
+: Parameters:
+:: player_index
+:: train -> LuaTrain
+: Returns:
+:: true if successful

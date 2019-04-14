@@ -58,7 +58,7 @@ find main locomotive in a given train
 == open_train_gui == 
 : opens train GUI for given player
 : Parameters:
-:: player_index
+:: player_index -> uint
 :: train -> LuaTrain
 : Returns:
 :: true if successful

@@ -72,20 +72,20 @@ To import the logger module, add this code to your mod:
 == custom_log ==
 Takes a variable number of arguments of any type. Arguments are converted into a human-readable string, concatenated and written to factorio_current.log. The logged message is pre-pended with the file and line from which custom_log was called.
 ;Parameters
-any number of arguments of any type
+: any number of arguments of any type
 ;Returns
-logged message -> string 
+: logged message -> string 
 
 == custom_print ==
 Takes a variable number of arguments of any type. Arguments are converted into a human-readable string, concatenate and printed to Factorios ingame console for every player.
 ;Parameters
-any number of arguments of any type
+: any number of arguments of any type
 ;Returns
-printed message -> string 
+: printed message -> string 
 
 == custom_tostring ==
 Takes a variable number of arguments of any type. Arguments are converted into a human-readable string, concatenate and returned.
 ;Parameters
-any number of arguments of any type
+: any number of arguments of any type
 ;Returns
-message -> string
+: message -> string

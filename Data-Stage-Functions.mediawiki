@@ -1,36 +1,34 @@
 
 = data/utilities =
 == copy_prototype ==
-: copies prototypes and assigns new name to properties like minable.result
-: Parameters:
-:: prototype -> LuaPrototype
-:: new_name -> string
-: Returns:
-:: copied prototype -> LuaPrototype
+Copies prototypes and assigns new name to properties like minable.result.
+; Parameters:
+: prototype -> LuaPrototype
+: new_name -> string
+; Returns:
+: copied prototype -> LuaPrototype
 
 == create_icons ==
-: adds new icon layers to a prototype icon or icons
-: Parameters:
-:: prototype -> LuaPrototype
-:: new_layers -> array of icon_layer { icon, icon_size, tint (optional) }
-: Returns:
-:: created layered icons  -> array of icon_layer { icon, icon_size, tint (optional) }
-:: nil on error
+Adds new icon layers to a prototype icon or icons.
+; Parameters:
+: prototype -> LuaPrototype
+: new_layers -> array of icon_layer { icon, icon_size, tint (optional) }
+; Returns:
+: created layered icons  -> array of icon_layer { icon, icon_size, tint (optional) }
+: nil on error
 
 == get_energy_value ==
-: returns energy strings as base unit value + suffix
-: example: get_energy_value('12kW') -> {12000, 'W'}
-: Parameters:
-:: energy -> string
-: Returns:
-:: value -> float
-:: unit -> string
+Returns energy strings as base unit value + suffix. Example get_energy_value('12kW') -> {12000, 'W'}
+; Parameters:
+: energy -> string
+; Returns:
+: value -> float
+: unit -> string
 
 == multiply_energy_value ==
-: multiplies energy string
-: example: multiply_energy_value('12kW', 2) -> '24000W'
-: Parameters:
-:: energy -> string
-:: multiplicator -> double
-: Returns:
-:: energy -> string
+Multiplies energy string. Example multiply_energy_value('12kW', 2) -> '24000W'
+; Parameters:
+: energy -> string
+: multiplicator -> double
+; Returns:
+: energy -> string

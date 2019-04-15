@@ -91,3 +91,7 @@ Takes a variable number of arguments of any type. Arguments are converted into a
 : any number of arguments of any type
 ;Returns
 : message -> string
+
+== settings ==
+
+to be written

@@ -17,8 +17,18 @@
 :: created layered icons  -> array of icon_layer { icon, icon_size, tint (optional) }
 :: nil on error
 
+== get_energy_value ==
+: returns energy strings as base unit value + suffix
+: example: get_energy_value('12kW') -> {12000, 'W'}
+: Parameters:
+:: energy -> string
+: Returns:
+:: value -> float
+:: unit -> string
+
 == multiply_energy_value ==
-: multiplies energy string, e.g. '12kW' with factor
+: multiplies energy string
+: example: multiply_energy_value('12kW', 2) -> '24000W'
 : Parameters:
 :: energy -> string
 :: multiplicator -> double

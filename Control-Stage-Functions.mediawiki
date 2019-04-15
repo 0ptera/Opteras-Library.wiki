@@ -65,25 +65,27 @@ opens train GUI for given player
 
 = script/logger =
 Adds customized log, print and tostring functions.
-To import the logger module, add this code to your mod:
- <nowiki>custom_log, custom_print, custom_tostring, logger_settings = require("__OpteraLib___.script.logger")()
-</nowiki>
+To import the logger module, add this code to your mod, use:
+ <nowiki>logger = require("__OpteraLib___.script.logger")</nowiki>
 
-== custom_log ==
+To import a single function, use:
+ <nowiki>my_log = require("__OpteraLib___.script.logger").log</nowiki>
+
+== log ==
 Takes a variable number of arguments of any type. Arguments are converted into a human-readable string, concatenated and written to factorio_current.log. The logged message is pre-pended with the file and line from which custom_log was called.
 ;Parameters
 : any number of arguments of any type
 ;Returns
-: logged message -> string 
+: logged_message -> string 
 
-== custom_print ==
+== print ==
 Takes a variable number of arguments of any type. Arguments are converted into a human-readable string, concatenate and printed to Factorios ingame console for every player.
 ;Parameters
 : any number of arguments of any type
 ;Returns
-: printed message -> string 
+: printed_message -> string 
 
-== custom_tostring ==
+== tostring ==
 Takes a variable number of arguments of any type. Arguments are converted into a human-readable string, concatenate and returned.
 ;Parameters
 : any number of arguments of any type

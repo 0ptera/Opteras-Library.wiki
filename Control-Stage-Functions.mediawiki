@@ -93,5 +93,7 @@ Takes a variable number of arguments of any type. Arguments are converted into a
 : message -> string
 
 == settings ==
+A table with keys <b>max_depth</b> and <b>class_dictionary'</b>.
 
-to be written
+<b>max_depth</b> decides how many levels of nested tables or objects are converted to string.
+<b>class_dictionary</b> is used to tell logger which Factorio objects to convert to string. The syntax and composition of the dictionary is explained in comments in the .lua file

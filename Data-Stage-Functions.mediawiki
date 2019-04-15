@@ -18,7 +18,8 @@ Adds new icon layers to a prototype icon or icons.
 : nil on error
 
 == get_energy_value ==
-Returns energy strings as base unit value + suffix. Example get_energy_value('12kW') -> {12000, 'W'}
+Returns energy strings as base unit value + suffix.<br />
+Example get_energy_value('12kW') -> {12000, 'W'}
 ; Parameters:
 : energy -> string
 ; Returns:
@@ -26,7 +27,8 @@ Returns energy strings as base unit value + suffix. Example get_energy_value('12
 : unit -> string
 
 == multiply_energy_value ==
-Multiplies energy string. Example multiply_energy_value('12kW', 2) -> '24000W'
+Multiplies energy string.<br />
+Example multiply_energy_value('12kW', 2) -> '24000W'
 ; Parameters:
 : energy -> string
 : multiplicator -> double

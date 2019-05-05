@@ -108,10 +108,12 @@ Takes a variable number of arguments of any type. Arguments are converted into a
 
 == add_debug_commands==
 Adds three new console commands: /global_log, /global_print and /wipe_ui.
-* /global_log [sub_table]: Writes global table to log file. If called with sub_table parameter, will write global[sub_table] instead.
-* /global_print [sub_table]: Same as global_log, but prints to console.
+* /global_log [sub.table]: Writes global table to log file. To only write parts of the global table, specify the sub tables as a single string, with each level separated by a dot.
+* /global_print [sub.table]: Same as global_log, but prints to console.
 * /wipe_ui [position]: Deletes all modded UI elements. Can be called with [position] parameter (left/center/top) to delete only elements attached to the specified GUI root element.
-
+;Usage example:
+Print global.data.my_table to console:
+ <nowiki>/global_print data.mytable</nowiki>
 
 == settings ==
 A table with keys <b>max_depth</b>, <b>read_all_properties</b> and <b>class_dictionary'</b>.

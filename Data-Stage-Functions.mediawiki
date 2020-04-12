@@ -5,7 +5,7 @@ Copies prototypes and assigns new name to properties like minable.result.
 ; Parameters:
 : prototype -> LuaPrototype
 : new_name -> string
-: remove_icon -> bool
+: remove_icon -> bool (optional)
 ; Returns:
 : copied prototype -> LuaPrototype
 

@@ -15,6 +15,7 @@
 [get_distance_squared](https://github.com/Yousei9/Opteras-Library/wiki/Control-Stage-Functions#get_distance_squared)<br />
 [ticks_to_timestring](https://github.com/Yousei9/Opteras-Library/wiki/Control-Stage-Functions#ticks_to_timestring)<br />
 [compare_tables](https://github.com/Yousei9/Opteras-Library/wiki/Control-Stage-Functions#compare_tables)<br />
+[format_version](https://github.com/Yousei9/Opteras-Library/wiki/Control-Stage-Functions#format_version)<br />
 
 ### script/train
 [get_main_locomotive](https://github.com/Yousei9/Opteras-Library/wiki/Control-Stage-Functions#get_main_locomotive)<br />

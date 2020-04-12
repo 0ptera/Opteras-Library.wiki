@@ -1,6 +1,6 @@
 
 = script/misc =
-== get_distance == 
+== get_distance ==
 calculates the distance in tiles between two positions
 ; Parameters:
 : position1 -> LuaPosition
@@ -17,7 +17,7 @@ adds new icon layers to a prototype icon or icons
 : created layered icons  -> array of icon_layer { icon, icon_size, tint (optional) }
 : nil on error
 
-== multiply_energy_value == 
+== multiply_energy_value ==
 multiplies energy string, e.g. '12kW' with factor
 ; Parameters:
 : energy -> string
@@ -25,14 +25,21 @@ multiplies energy string, e.g. '12kW' with factor
 ; Returns:
 : energy -> string
 
-== ticks_to_timestring == 
+== ticks_to_timestring ==
 converts ticks into a string in hh:mm:ss format
 ; Parameters:
 : tick -> uint
 ; Returns:
 : time -> string
 
-== format_version== 
+== compare_tables ==
+(shallowly) compares two tables by content
+; Parameters:
+: table1, table2
+; Returns:
+: bool
+
+== format_version==
 converts arbitrary version string X.Y.Z into xx.yy.zz for comparison
 ; Parameters:
 : version -> string
@@ -40,28 +47,28 @@ converts arbitrary version string X.Y.Z into xx.yy.zz for comparison
 : formatted version -> string
 
 = script/train =
-== get_main_locomotive == 
+== get_main_locomotive ==
 find main locomotive in a given train
 ; Parameters:
 : train -> LuaTrain
 ; Returns:
 : locomotive -> LuaEntity
 
-== get_train_name == 
+== get_train_name ==
 find main locomotive name in a given train
 ; Parameters:
 : train -> LuaTrain
 ; Returns:
 : name -> string
 
-== rotate_carriage == 
+== rotate_carriage ==
 rotates a single carriage of a train
 ; Parameters:
 : carriage -> LuaEntity
 ; Returns:
 : true if rotated successful
 
-== get_train_composition_string == 
+== get_train_composition_string ==
 creates string representing train composition.<br />
 L for locomotives, C for cargo wagons, F for fluid wagons, A for artillery wagon
 ; Parameters:
@@ -69,7 +76,7 @@ L for locomotives, C for cargo wagons, F for fluid wagons, A for artillery wagon
 ; Returns:
 : string
 
-== open_train_gui == 
+== open_train_gui ==
 opens train GUI for given player
 ; Parameters:
 : player_index -> uint
@@ -90,14 +97,14 @@ Takes a variable number of arguments of any type. Arguments are converted into a
 ;Parameters
 : any number of arguments of any type
 ;Returns
-: logged_message -> string 
+: logged_message -> string
 
 == print ==
 Takes a variable number of arguments of any type. Arguments are converted into a human-readable string, concatenate and printed to Factorios ingame console for every player.
 ;Parameters
 : any number of arguments of any type
 ;Returns
-: printed_message -> string 
+: printed_message -> string
 
 == tostring ==
 Takes a variable number of arguments of any type. Arguments are converted into a human-readable string, concatenate and returned.
